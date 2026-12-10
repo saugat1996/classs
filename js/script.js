@@ -2,9 +2,9 @@
    Portfolio starter – edit the CONFIG block below first!
    ===================================================== */
 const CONFIG = {
-  name: "Your Name",
-  username: "your-username",            // your GitHub username
-  repo: "your-username.github.io",      // repository name (user site)
+  name: "Saugat subedi",
+  username: "saugat1996",            // your GitHub username
+  repo: "saugat1996.github.io",      // repository name (user site)
   bio: "I am a Web Design Fundamentals student. This site is written in plain HTML, CSS and JavaScript, and it is hosted for free on GitHub Pages.",
   skills: ["HTML5", "CSS3", "Flexbox", "CSS Grid", "JavaScript", "Git & GitHub", "Responsive design"],
   projects: [
